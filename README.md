@@ -513,15 +513,6 @@ Suggested citation template (replace placeholders before publication):
 
 No explicit LICENSE file was present in the supplied repository. No open-source license is asserted by this README. The copyright holder should select and publish appropriate licensing terms before inviting redistribution or reuse. Third-party dependencies remain subject to their respective licenses.
 
-### Maintainer and contact
-
-- **Research lead / maintainer:** [Add name and affiliation]
-- **Official website:** [Add verified project URL]
-- **Contact email:** [Add official project email]
-- **Repository:** [Add public GitHub URL]
-
----
-
 **PREDICT-OT | Research intelligence for safer, more resilient essential services.**
 
 *Research demonstration only. All real-world OT interventions require independent validation, applicable safety procedures and authorization by qualified operators.*
